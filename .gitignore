@@ -1,0 +1,10 @@
+config.json
+database/
+node_modules/
+session/
+sessions/
+auth/
+creds.json
+.env
+.env.*
+*.pem
