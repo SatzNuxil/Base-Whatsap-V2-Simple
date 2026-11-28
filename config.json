@@ -1,0 +1,11 @@
+{
+  "ownerNumber": "6285137874082",
+  "botName": "EvoBotz",
+  "devName": "LevviCode", 
+  "mode": "public",
+  "prefix": ".",
+  "limits": {
+    "maxMessagesPerGroup": 1000,
+    "crmMaxCodeChars": 50000
+  }
+}
